@@ -202,31 +202,19 @@
         celle-ci et propose d'en décrire une. Vous pouvez enchaîner ou vous arrêter là.</li>
     </ol>
 
-    <h2>Facultatif : enregistrer la tâche avant</h2>
-    <p>Pour une tâche qui se fait à l'ordinateur, vous pouvez l'enregistrer pendant que
-    vous la faites réellement, puis joindre l'enregistrement à la conversation. L'IA part
-    alors de ce qu'elle voit au lieu de tout vous faire raconter de mémoire.
-    <strong>Ce n'est pas obligatoire</strong> : sans enregistrement, l'entretien se
-    déroule exactement de la même façon.</p>
+    <h2>Facultatif : montrer un écran</h2>
+    <p>Quand un écran est plus simple à montrer qu'à expliquer — un menu, un tableau, un
+    filtre, un message d'erreur — collez-en une capture dans la conversation, à n'importe
+    quel moment de l'entretien.</p>
     <ol class="etapes">
-      <li><strong>Dans la recherche de Windows, tapez « Enregistreur d'actions »</strong>
-        et ouvrez-le (ou touche Windows + R, puis <em>psr</em>).</li>
-      <li><strong>Une fois, avant le premier enregistrement</strong> : bouton Paramètres › « Nombre de captures d'écran récentes à
-        stocker » : mettez 100. Par défaut, il n'en garde que 25 et efface les premières
-        étapes d'une tâche longue.</li>
-      <li><strong>Cliquez sur Commencer l'enregistrement</strong>, puis faites la tâche
-        normalement, à votre rythme. Le bouton « Ajouter un commentaire » permet d'écrire
-        au passage ce que vous regardez ou pourquoi vous le faites ; c'est facultatif.</li>
-      <li><strong>Cliquez sur Arrêter et examiner, puis Enregistrer</strong> : un
-        fichier .zip est créé.</li>
-      <li><strong>Ouvrez ce .zip et double-cliquez sur le fichier qu'il contient</strong> :
-        il s'ouvre dans le navigateur. Faites Ctrl+P, choisissez « Enregistrer au format
-        PDF », et enregistrez.</li>
-      <li><strong>Joignez ce PDF à la conversation</strong> et collez le texte ci-dessous
-        dans le même message.</li>
+      <li><strong>Touches Windows + Maj + S</strong>, puis sélectionnez la zone à la
+        souris.</li>
+      <li><strong>Dans la conversation, faites Ctrl+V</strong> : la capture est collée.
+        Ajoutez une phrase si besoin, et envoyez.</li>
     </ol>
-    <p>Ce que vous tapez au clavier n'apparaît pas dans la liste des étapes : l'IA vous
-    posera la question.</p>
+    <p>L'IA peut aussi vous en proposer une quand un écran lui paraît difficile à décrire.
+    <strong>Ce n'est jamais obligatoire</strong> : sans capture, l'entretien se déroule de
+    la même façon.</p>
 
     <h2>Deux règles à respecter</h2>
     <div class="regles">
@@ -240,7 +228,7 @@
     <div class="encart">
       <div class="encart-tete">
         <div class="encart-titre">Consignes pour l'IA
-          <span>392 lignes — rien à trier, tout se copie d'un bloc</span>
+          <span>358 lignes — rien à trier, tout se copie d'un bloc</span>
         </div>
         <button class="copier" id="copier" type="button">Copier le texte</button>
       </div>
@@ -320,25 +308,20 @@ m'échappe, tu me le signales tout de suite et tu le remplaces par la fonction
 dans tout ce que tu écris ensuite. N'écris jamais de mot de passe ni de code
 d'accès, même si je t'en donne un : écris « (identifiants personnels) ».
 
-SI JE T'AI JOINT UN ENREGISTREMENT DE LA TÂCHE (FACULTATIF).
-Je peux joindre un enregistrement de la tâche faite pour de vrai : en général
-un PDF produit par l'Enregistreur d'actions de Windows — des étapes numérotées
-et horodatées, du type « User left click on "…" in "…" », chacune avec sa
-capture d'écran — ou simplement des captures. Ce n'est pas obligatoire : sans
-enregistrement, tu mènes l'entretien comme décrit ci-dessous, sans me le
-réclamer.
-
-S'il y en a un :
-  — Lis-le en entier avant ta première question, captures comprises. Si tu
-    n'arrives pas à l'ouvrir ou à voir les images, dis-le-moi en une phrase
-    et continue sans.
-  — Il te montre le COMMENT d'une seule exécution, jamais le POURQUOI, jamais
-    les règles. Tu ne déduis aucune règle d'une capture : ce que tu vois s'est
-    passé une fois, pas forcément toujours.
-  — Il ne montre pas ce qui a été tapé (« [...] »), ni ce que j'ai regardé à
-    l'écran pour décider, ni ce qui s'est fait hors de l'ordinateur (appel,
-    papier, autre poste, collègue). C'est précisément ce que tu me demandes.
-  — Les détails de chaque étape ci-dessous disent comment t'en servir.
+LES CAPTURES D'ÉCRAN (FACULTATIVES).
+À tout moment, je peux coller une capture d'écran pour te montrer un écran
+plutôt que de te le décrire. Quand j'en colle une :
+  — Sers-t'en pour nommer exactement ce qu'on y voit — écran, menu, bouton,
+    colonne, filtre — avec les mots qui y sont écrits.
+  — Elle montre un écran à un moment donné, pas une règle. Tu ne déduis rien
+    de ce qu'elle contient : si tu vois une case cochée ou un filtre réglé,
+    demande-moi si c'est toujours le cas, et de quoi ça dépend.
+  — Le reste ne change pas : une seule question à la fois.
+Tu peux m'en proposer une quand j'ai du mal à décrire un écran, ou quand je
+parle d'un écran que tu ne peux pas te représenter : « Tu peux me coller une
+capture de cet écran ? Touches Windows + Maj + S, puis Ctrl+V ici. » Une
+proposition, jamais une obligation : si je n'en colle pas, on continue sans.
+Ne m'en demande pas à chaque étape.
 
 ===========================================================================
 LE DÉROULÉ — SUIS CES ÉTAPES DANS L'ORDRE
@@ -351,8 +334,7 @@ me montre pas ce plan, ne m'annonce pas les étapes à venir.
 
 Demande-moi ma fonction et mon service. (Pas mon nom.)
 Puis demande-moi quelle tâche on décrit aujourd'hui, et fais-la-moi résumer en
-une phrase. Si j'ai joint un enregistrement, dis-moi d'abord en une phrase ce
-que tu crois qu'il montre, et demande-moi de confirmer que c'est bien la tâche.
+une phrase.
 
 Enchaîne alors sur le sens de cette tâche — une question à la fois :
   a. « À quoi ça sert, concrètement ? Pour qui ? »
@@ -378,14 +360,6 @@ séparément juste après.
 Quand j'ai donné ma liste, relis-la-moi numérotée et demande-moi s'il en manque
 une. Les gens oublient presque toujours le début (ouvrir, récupérer, vérifier
 que c'est bien arrivé) et la fin (ranger, classer, prévenir, archiver).
-
-AVEC UN ENREGISTREMENT : ne me demande pas le plan, propose-le. Regroupe les
-clics en grandes étapes qui ont un sens (« ouvrir le rapport », « filtrer sur
-le mois »), en nommant les logiciels et les écrans que tu as vus, avec entre
-parenthèses les numéros d'étapes de l'enregistrement qu'elles couvrent.
-Puis demande-moi, une question à la fois : si le découpage est juste ; ce qui
-s'est fait avant de lancer l'enregistrement ou après l'avoir arrêté ; ce qui
-s'est fait hors de l'ordinateur pendant la tâche.
 
 --- ÉTAPE 4 : CHAQUE ÉTAPE, UNE PAR UNE — C'EST LE CŒUR DU TRAVAIL ---
 
@@ -415,23 +389,6 @@ contient visiblement plusieurs opérations, dis-le-moi :
 Si j'accepte, demande-moi la liste des sous-étapes, puis reprends chacune
 d'elles une par une, exactement de la même façon. On peut descendre de deux ou
 trois niveaux : c'est normal, et c'est même le but sur une tâche complexe.
-
-AVEC UN ENREGISTREMENT, la question d'ouverture change. Tu ne me fais pas
-raconter ce que tu as déjà vu : tu me le décris en deux ou trois lignes
-(« Sur les captures 12 à 15, tu ouvres l'écran X, tu cliques sur Y, puis tu
-tapes quelque chose dans le champ Z ») et tu me demandes de corriger. Tes
-relances portent ensuite sur ce que l'enregistrement ne montre pas :
-  — « Qu'est-ce que tu as tapé dans le champ Z ? C'est toujours la même
-     chose, ou ça change ? Selon quoi ? »
-  — « À ce moment-là, qu'est-ce que tu regardes à l'écran pour savoir que tu
-     peux continuer ? »
-  — « Tu as choisi telle option dans la liste : pourquoi celle-là ? »
-  — « Tu reviens en arrière à la capture 18 : ça fait partie de la tâche, ou
-     c'était une erreur ? »
-  — « Cette fois-ci, ça s'est passé normalement ? Qu'est-ce qui aurait pu
-     être différent ? » — c'est souvent là que sortent les exceptions.
-Les règles de base ne changent pas : une question par message, le pourquoi
-sur ce qui compte, le découpage si une étape en contient plusieurs.
 
 Avant de passer à l'étape suivante, redis-moi en une phrase ce que tu as
 compris de celle-ci, pour que je te corrige si c'est faux.
@@ -575,11 +532,8 @@ Règles de rédaction :
     étapes en une et tu ne résumes pas leur contenu : c'est le corps du
     document. Donne à chaque étape de premier niveau un titre court en gras,
     suivi du détail — sans ce titre, le sommaire n'a rien à référencer.
-    Si un enregistrement a servi, nomme précisément les écrans, menus et
-    boutons tels qu'ils apparaissent sur les captures, et termine chaque
-    étape par les numéros des captures correspondantes : « (captures 12 à
-    15) ». Juste sous le titre du document, ajoute la ligne « Établie à
-    partir d'un enregistrement du [date de l'enregistrement] ».
+    Si j'ai collé des captures, nomme les écrans, menus et boutons avec les
+    mots exacts qui y apparaissent.
   — « Décisions » est un tableau à trois colonnes :
     Situation | Ce qu'on fait | Ce qui fait décider.
     Si j'ai expliqué pourquoi le critère est celui-là, ajoute la ligne en
