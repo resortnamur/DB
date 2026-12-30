@@ -305,6 +305,7 @@
     }
 
     .group-link-tag {
+      white-space: nowrap;
       font-size: 10px;
       font-weight: 500;
       letter-spacing: .1em;
@@ -416,57 +417,77 @@
 
       <div class="grid">
 
-        <!-- Infos CCRN — documents du personnel -->
-        <a class="card" href="https://infos.ccrn.workers.dev/" target="_blank" rel="noopener">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/><path d="M9 7h7M9 11h7"/></svg>
+        <!-- Chatbots — groupe -->
+        <div class="card-group">
+          <div class="group-header">
+            <div class="card-icon" style="flex-shrink:0">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/></svg>
+            </div>
+            <div>
+              <div class="group-title">Chatbots</div>
+            </div>
           </div>
-          <div class="card-title">Infos CCRN</div>
-          <div class="card-desc">Règlement de travail, ROI et politique de réintégration : recherche instantanée et assistant qui répond en citant l'article. Accès par code, à communiquer au personnel.</div>
-          <div class="card-arrow">
-            Ouvrir
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <div class="group-desc">Une question posée ou un message collé : l'assistant répond à partir des documents et des informations de la maison.</div>
+          <div class="group-items">
+            <a class="group-link" href="https://claude.ai/project/01a28894-a8d5-736d-a835-c80ea287795c" target="_blank" rel="noopener">
+              <span class="group-link-text">
+                <span class="group-link-label">Le Resort au quotidien</span>
+                <span class="group-link-sub">Règlements du personnel, agenda des 60 prochains jours, contacts, fiches pratiques, politique IA. Avec un compte Claude du resort.</span>
+              </span>
+              <span class="group-link-tag">Ouvrir ↗</span>
+            </a>
+            <a class="group-link" href="https://infos.ccrn.workers.dev/" target="_blank" rel="noopener">
+              <span class="group-link-text">
+                <span class="group-link-label">Infos CCRN</span>
+                <span class="group-link-sub">Règlement de travail, ROI et politique de réintégration, avec l'article cité. Pour tout le personnel, accès par code.</span>
+              </span>
+              <span class="group-link-tag">Ouvrir ↗</span>
+            </a>
+            <a class="group-link" href="https://outils.ccrn.workers.dev/avis/" target="_blank" rel="noopener">
+              <span class="group-link-text">
+                <span class="group-link-label">Réponses aux avis et aux mails</span>
+                <span class="group-link-sub">Un avis ou un mail collé, une réponse proposée dans la langue du client. Réception, restaurant et casino, accès par code.</span>
+              </span>
+              <span class="group-link-tag">Ouvrir ↗</span>
+            </a>
+            <a class="group-link" href="https://outils.ccrn.workers.dev/evenements/" target="_blank" rel="noopener">
+              <span class="group-link-text">
+                <span class="group-link-label">Demandes d'événement</span>
+                <span class="group-link-sub">Un mail de demande collé : résumé, informations manquantes et projet de réponse. Équipe événementielle, accès par code.</span>
+              </span>
+              <span class="group-link-tag">Ouvrir ↗</span>
+            </a>
           </div>
-        </a>
+        </div>
 
-        <!-- Duty — procédures des Duty managers -->
-        <a class="card" href="https://duty.ccrn.workers.dev/" target="_blank" rel="noopener">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5l8-3z"/><path d="M12 8v4M12 16h.01"/></svg>
+        <!-- Applications sur téléphone — groupe -->
+        <div class="card-group">
+          <div class="group-header">
+            <div class="card-icon" style="flex-shrink:0">
+              <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            </div>
+            <div>
+              <div class="group-title">Applications sur téléphone</div>
+            </div>
           </div>
-          <div class="card-title">Duty — procédures</div>
-          <div class="card-desc">Les procédures des Duty managers sur téléphone : boutons d'urgence, recherche, dictée et assistant. Fonctionne sans réseau. Accès par code. Version 1, en cours d'écriture.</div>
-          <div class="card-arrow">
-            Ouvrir
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <div class="group-desc">À installer sur l'écran d'accueil. Fonctionnent sans réseau.</div>
+          <div class="group-items">
+            <a class="group-link" href="https://duty.ccrn.workers.dev/" target="_blank" rel="noopener">
+              <span class="group-link-text">
+                <span class="group-link-label">Duty — procédures</span>
+                <span class="group-link-sub">Boutons d'urgence, recherche, dictée et assistant pour les Duty managers. Accès par code. En cours d'écriture.</span>
+              </span>
+              <span class="group-link-tag">Ouvrir ↗</span>
+            </a>
+            <a class="group-link" href="https://resortnamur.github.io/chine/" target="_blank" rel="noopener">
+              <span class="group-link-text">
+                <span class="group-link-label">Voyage en Chine — octobre 2026</span>
+                <span class="group-link-sub">Programme, salons, adresses en chinois à montrer au chauffeur, contacts et phrases utiles.</span>
+              </span>
+              <span class="group-link-tag">Ouvrir ↗</span>
+            </a>
           </div>
-        </a>
-
-        <!-- Réponses aux avis et aux mails — outils des équipes -->
-        <a class="card" href="https://outils.ccrn.workers.dev/avis/" target="_blank" rel="noopener">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/></svg>
-          </div>
-          <div class="card-title">Réponses aux avis et aux mails</div>
-          <div class="card-desc">Un avis client ou un mail collé, une réponse proposée dans la langue du client, avec les faits de l'hôtel, du restaurant et du casino. Pour la réception, le restaurant et le casino. Accès par code.</div>
-          <div class="card-arrow">
-            Ouvrir
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </div>
-        </a>
-
-        <!-- Demandes d'événement — outils des équipes -->
-        <a class="card" href="https://outils.ccrn.workers.dev/evenements/" target="_blank" rel="noopener">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-          </div>
-          <div class="card-title">Demandes d'événement</div>
-          <div class="card-desc">Un mail de demande de séminaire ou de réunion collé : salles possibles, informations manquantes et projet de réponse. Pour l'équipe événementielle. Accès par code.</div>
-          <div class="card-arrow">
-            Ouvrir
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </div>
-        </a>
+        </div>
 
         <!-- Décrire une procédure avec l'aide d'une IA -->
         <a class="card" href="procedures.html">
@@ -577,19 +598,6 @@
           </div>
           <div class="card-title">Ordre du jour connecté</div>
           <div class="card-desc">Ordre du jour partagé et collaboratif en temps réel.</div>
-          <div class="card-arrow">
-            Ouvrir
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </div>
-        </a>
-
-        <!-- Voyage en Chine -->
-        <a class="card" href="https://resortnamur.github.io/chine/" target="_blank" rel="noopener">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
-          </div>
-          <div class="card-title">Voyage en Chine — octobre 2026</div>
-          <div class="card-desc">Programme, salons, adresses en chinois à montrer au chauffeur, contacts et phrases utiles. À installer sur le téléphone, fonctionne sans réseau.</div>
           <div class="card-arrow">
             Ouvrir
             <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
